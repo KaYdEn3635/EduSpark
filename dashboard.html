@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EduSpark</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html">EduSpark</a></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><button class="nav-link logout-btn" id="logoutBtn">Logout</button></li>
+                <li><button class="theme-toggle" id="themeToggle">🌙</button></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <section class="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Welcome back, <span id="studentName">Student</span>!</h1>
+                <p>Continue your learning journey</p>
+            </div>
+
+            <!-- Dashboard Stats -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <h3 id="enrolledCount">3</h3>
+                    <p>Enrolled Courses</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="completedCount">1</h3>
+                    <p>Completed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="progressPercent">67%</h3>
+                    <p>Overall Progress</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="studyStreak">15</h3>
+                    <p>Study Streak</p>
+                </div>
+            </div>
+
+            <!-- Enrolled Courses -->
+            <div class="dashboard-section">
+                <h2>Your Enrolled Courses</h2>
+                <div class="enrolled-courses" id="enrolledCourses">
+                    <!-- Enrolled courses will be loaded by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="dashboard-section">
+                <h2>Recent Activity</h2>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon">📚</div>
+                        <div class="activity-content">
+                            <h4>Completed lesson: "DOM Manipulation"</h4>
+                            <p>Frontend with HTML/CSS • 2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🎯</div>
+                        <div class="activity-content">
+                            <h4>Started new course: "Data Structures in JS"</h4>
+                            <p>1 day ago</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🏆</div>
+                        <div class="activity-content">
+                            <h4>Earned certificate: "HTML & CSS Fundamentals"</h4>
+                            <p>3 days ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recommended Courses -->
+            <div class="dashboard-section">
+                <h2>Recommended for You</h2>
+                <div class="recommended-courses" id="recommendedCourses">
+                    <!-- Recommended courses will be loaded by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
